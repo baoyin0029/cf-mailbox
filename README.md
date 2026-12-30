@@ -4,13 +4,15 @@
 
 ## 一键部署
 
-把本仓库传到你的公开 GitHub 仓库后，打开：
+在手机浏览器打开：
 
 ```
-https://deploy.workers.cloudflare.com/?url=https://github.com/你的GitHub用户名/你的仓库名
+https://deploy.workers.cloudflare.com/?url=https://github.com/baoyin0029/cf-mailbox
 ```
 
-部署页面填 `MAIL_DOMAIN`（你的域名，例如 `example.com`），点创建并部署即可。Cloudflare 会自动创建 Worker、D1 数据库并绑定好。
+用 GitHub 登录授权 → 点「创建并部署」。Cloudflare 会自动创建 Worker、D1 数据库并绑定好，无需填写任何密钥。
+
+若部署页面出现 `MAIL_DOMAIN` 输入框，填你的域名（例如 `example.com`，不要带 `@`）；如果没出现，部署后在 Worker →「设置」→「变量」里新增 `MAIL_DOMAIN` 即可。
 
 ## 部署后只需做一件事
 
