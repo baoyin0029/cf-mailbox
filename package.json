@@ -1,0 +1,13 @@
+{
+  "name": "cf-mailbox",
+  "private": true,
+  "version": "1.0.0",
+  "description": "单文件 Cloudflare Workers 邮箱服务：别人可自助注册邮箱并收信，零依赖、自动建库",
+  "cloudflare": {
+    "bindings": {
+      "MAIL_DOMAIN": {
+        "description": "你的邮箱域名，例如 example.com（域名需托管在 Cloudflare 并开启 Email Routing）；留空则按访问域名自动推断"
+      }
+    }
+  }
+}
